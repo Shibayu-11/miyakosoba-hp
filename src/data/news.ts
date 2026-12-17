@@ -14,6 +14,30 @@ export type NewsItem = {
 // 仮データ。後日 microCMS / Supabase 等のCMSに差し替える前提。
 export const news: NewsItem[] = [
   {
+    id: 'morning-tenkasu-gohan-202612',
+    category: 'newMenu',
+    date: '2026-12-17',
+    title: {
+      ja: '都そば、モーニング始めます。「朝の天かすごはんセット」',
+      en: 'Introducing the Morning Tenkasu Rice Set',
+      zh: '都荞麦推出早餐「天妇罗脆粒米饭套餐」',
+      ko: '미야코소바 아침 메뉴 「텐카스 밥 세트」 출시',
+    },
+    excerpt: {
+      ja: '天かすごはんに、そばまたはうどんが付いて380円。開店から午前10時30分までのモーニングセットです。',
+      en: 'Tenkasu rice with your choice of soba or udon for ¥380, served from opening until 10:30 a.m.',
+      zh: '天妇罗脆粒米饭搭配荞麦面或乌冬面，售价380日元。从开门营业至上午10点30分供应。',
+      ko: '텐카스 밥과 소바 또는 우동을 380엔에 즐겨 보세요. 개점부터 오전 10시 30분까지 판매합니다.',
+    },
+    image: '/images/news-morning-tenkasu-gohan-202612.jpg',
+    body: {
+      ja: '都そば初のモーニングメニュー「朝の天かすごはんセット」が登場しました。\n\nほかほかの白米にサクサクの天かすをのせ、都そば自慢の丼ダレと七味をかけた天かすごはん。お供の麺は、そば・うどんからお選びいただけます。七味はたっぷりかけるのがおすすめです。\n\n「立ち食いそばといえばこれ」と言っていただけるよう、約半年かけて考えた朝の一品です。毎日頑張るお客様の朝を支えたいという思いから、380円でご用意しました。\n\n【価格】380円\n【提供時間】開店から午前10時30分まで\n\n皆様のご来店を心よりお待ちしております。',
+      en: 'Miyako Soba’s first breakfast menu is here: the Morning Tenkasu Rice Set.\n\nWarm white rice is topped with crispy tempura crumbs, our signature rice bowl sauce and shichimi chili spice. Choose soba or udon on the side. We recommend a generous sprinkle of shichimi.\n\nWe spent about six months developing a breakfast that feels at home at a standing soba shop. We’re offering it for ¥380 to give our hard-working guests a good start to the day.\n\nPrice: ¥380\nHours: From opening until 10:30 a.m.\n\nWe look forward to welcoming you.',
+      zh: '都荞麦首款早餐「天妇罗脆粒米饭套餐」登场。\n\n热腾腾的白米饭铺上酥脆的天妇罗脆粒，淋上都荞麦特制盖饭酱汁，再撒上七味粉。搭配的面条可选荞麦面或乌冬面。推荐多撒一些七味粉。\n\n我们花了约半年时间研发这款适合立食荞麦店的早餐，希望用380日元的套餐为每天努力的顾客开启美好的一天。\n\n价格：380日元\n供应时间：从开门营业至上午10点30分\n\n诚挚期待您的光临。',
+      ko: '미야코소바의 첫 아침 메뉴 「텐카스 밥 세트」가 나왔습니다.\n\n따뜻한 흰쌀밥에 바삭한 튀김 부스러기와 미야코소바 특제 덮밥 소스, 시치미를 더했습니다. 곁들일 면은 소바와 우동 중에서 고르실 수 있습니다. 시치미는 넉넉히 뿌려 드시는 것을 추천합니다.\n\n서서 먹는 소바 가게에 어울리는 아침 메뉴를 약 반년간 고민했습니다. 매일 애쓰시는 고객님의 아침에 힘을 보태고자 380엔에 준비했습니다.\n\n가격: 380엔\n제공 시간: 개점부터 오전 10시 30분까지\n\n여러분의 방문을 기다리겠습니다.',
+    },
+  },
+  {
     id: 'potaten-soba-202610',
     category: 'newMenu',
     date: '2026-10-09',

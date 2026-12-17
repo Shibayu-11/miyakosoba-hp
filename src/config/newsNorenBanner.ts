@@ -21,6 +21,8 @@ export type NewsNorenBannerLink = {
    * 一度サイトを見た人には最大7日間、古いポスターが表示されたままになる。
    */
   poster?: string;
+  /** ポスターの価格や提供時間が端にある場合は、余白を入れて全体を表示する。 */
+  posterFit?: 'contain';
 };
 
 export const newsNorenBanner = {
@@ -39,11 +41,12 @@ export const newsNorenBanner = {
       className: 'left-[3.9%] top-[26.5%] h-[50%] w-[15.2%]',
     },
     {
-      to: '/news/potaten-soba-202610',
-      label: '都そばの新名物「ぽて天」10月13日発売',
+      to: '/news/morning-tenkasu-gohan-202612',
+      label: '都そばのモーニング「朝の天かすごはんセット」',
       // 背景バナー上の掛け軸の実寸（1748x900 中の x348-669 / y240-707）。枠の比率は 322:468。
       className: 'left-[19.908%] top-[26.667%] h-[52%] w-[18.421%]',
-      poster: '/images/news-potaten-soba-v2.jpg',
+      poster: '/images/news-morning-tenkasu-gohan-202612.jpg',
+      posterFit: 'contain',
     },
     {
       to: '/news/miyakosoba-no-hi-202606',
