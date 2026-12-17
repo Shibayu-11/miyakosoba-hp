@@ -13,11 +13,11 @@ export type Store = {
   closedNote?: boolean;
   position: { lat: number; lng: number };
   // status: unverified を立てると「要確認」バッジが出る。
-  // 現在は全32店舗が本部提供の一覧どおりなので、どの店舗にも設定していない。
+  // 現在の掲載店舗には設定していない。
   status?: 'confirmed' | 'unverified';
 };
 
-// 出典: 本部提供の「都そば_営業時間」一覧（全32店舗）。
+// 出典: 本部提供の「都そば_営業時間」一覧。
 // 店舗名・郵便番号・住所・電話番号・営業時間・定休日はすべてこの一覧の値。
 // 座標だけは一覧に含まれないため、住所から求めた近似値を引き継いでいる。
 export const stores: Store[] = [
@@ -56,7 +56,6 @@ export const stores: Store[] = [
   { id: 'sannomiya', name: '都そば 三宮サンシティ店', prefecture: '兵庫県', postalCode: '651-0096', address: '神戸市中央区雲井通6-1-15 サンシティビル1F A110号', phone: '080-5764-9584', hours: '7:00〜22:00', closed: '1/1〜1/3', position: { lat: 34.6965, lng: 135.1972 } },
   { id: 'amagasaki2', name: '都そば 第二尼崎店', prefecture: '兵庫県', postalCode: '660-0884', address: '尼崎市神田中通3-30', phone: '080-5764-9585', hours: '7:00〜20:00', closed: '1/1〜1/3', position: { lat: 34.7330, lng: 135.4135 } },
   { id: 'itami-sunroad', name: '都そば サンロード伊丹店', prefecture: '兵庫県', postalCode: '664-0851', address: '伊丹市中央5-1-1', phone: '080-5764-9587', hours: '7:00〜20:00', closed: '1/1〜1/3', position: { lat: 34.7810, lng: 135.4010 } },
-  { id: 'tachibana-jt', name: '都そば 立花ジョイタウン店', prefecture: '兵庫県', postalCode: '660-0052', address: '尼崎市七松町1-1-1-108', phone: '080-5764-9591', hours: '7:00〜20:00', closed: '1/1〜1/3', position: { lat: 34.7380, lng: 135.3920 } },
   { id: 'shin-nagata', name: '都そば 新長田店', prefecture: '兵庫県', postalCode: '653-0038', address: '神戸市長田区若松町5-2-1-126', phone: '080-5764-9598', hours: '7:00〜20:00', closed: '1/1〜1/3', position: { lat: 34.6650, lng: 135.1430 } },
 ];
 
