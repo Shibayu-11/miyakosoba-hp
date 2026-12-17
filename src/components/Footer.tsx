@@ -3,8 +3,6 @@ import { Link } from 'react-router-dom';
 import { useT } from '../i18n/LanguageContext';
 import { socialLinks } from '../config/socialLinks';
 
-const CONTACT_URL = (import.meta.env.VITE_CONTACT_URL as string | undefined) ?? '/contact';
-
 export default function Footer() {
   const { t } = useT();
   const navItems = [
@@ -86,20 +84,9 @@ export default function Footer() {
 
         <div className="border-t border-white/10 mt-8 pt-5 text-xs font-bold text-white/70">
           <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2">
-            {CONTACT_URL.startsWith('/') ? (
-              <Link to={CONTACT_URL} className="hover:text-white hover:underline underline-offset-4 transition-colors">
-                {t.footer.contact}
-              </Link>
-            ) : (
-              <a
-                href={CONTACT_URL}
-                target="_blank"
-                rel="noreferrer"
-                className="hover:text-white hover:underline underline-offset-4 transition-colors"
-              >
-                {t.footer.contact}
-              </a>
-            )}
+            <Link to="/contact" className="hover:text-white hover:underline underline-offset-4 transition-colors">
+              {t.footer.contact}
+            </Link>
             <span className="opacity-40">|</span>
             <Link to="/tokutei" className="hover:text-white hover:underline underline-offset-4 transition-colors">
               {t.footer.tokutei}

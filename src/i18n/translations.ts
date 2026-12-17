@@ -142,23 +142,6 @@ export type Dict = {
     phoneNumber: string;
     phoneHoursLabel: string;
     phoneHours: string;
-    notesHeading: string;
-    notes: string[];
-    formHeading: string;
-    required: string;
-    replyLabel: string;
-    replyNo: string;
-    replyYes: string;
-    storeLabel: string;
-    storePlaceholder: string;
-    dateLabel: string;
-    categoryLabel: string;
-    categoryPlaceholder: string;
-    categories: string[];
-    messageLabel: string;
-    charCount: (n: number, max: number) => string;
-    submit: string;
-    submittedMessage: string;
   };
 };
 
@@ -313,34 +296,11 @@ export const translations: Record<Lang, Dict> = {
     contact: {
       label: 'CONTACT',
       heading: 'お問い合わせ',
-      intro: '店舗・メニュー・採用などに関するご意見やご質問は、以下のフォームまたはお電話にて承っております。',
+      intro: '店舗・メニュー・採用などに関するご意見やご質問は、お電話にて承っております。',
       phoneHeading: 'お電話でのお問い合わせ',
       phoneNumber: '06-6372-2061',
       phoneHoursLabel: '受付時間',
       phoneHours: '7:00〜22:00（土日祝日を含む）',
-      notesHeading: 'お問い合わせに際してのご注意',
-      notes: [
-        '弊社からお送りする返信メールにつきましては、回答内容の転載・二次利用はご遠慮ください。',
-        '弊社からのメールを受信できるよう、迷惑メール設定等をご確認ください。',
-        'お問い合わせ内容によっては、電話・郵便などの連絡手段を取らせていただく場合がございます。資料送付等をご希望の際は、必ずご住所をご入力ください。',
-        'お問い合わせ内容は具体的にご入力ください。内容によりご回答しかねる場合がございますので、あらかじめご了承ください。',
-        '半角カタカナのご入力は、表示・送信の際に不具合が生じる可能性がございます。必ず全角カタカナでご入力ください。',
-      ],
-      formHeading: 'お問い合わせフォーム',
-      required: '必須',
-      replyLabel: '返信のご希望',
-      replyNo: '返信を希望しない',
-      replyYes: '返信を希望する',
-      storeLabel: 'ご利用店舗',
-      storePlaceholder: '店舗を選択してください',
-      dateLabel: 'ご利用日時／ご予定日時',
-      categoryLabel: 'お問い合わせカテゴリ',
-      categoryPlaceholder: '選択してください',
-      categories: ['ご予約について', 'メニューについて', '店舗・営業時間について', 'ご意見・ご感想', '採用について', 'その他'],
-      messageLabel: 'ご意見・お問い合わせ内容',
-      charCount: (n, max) => `文字数 ${n} / ${max}`,
-      submit: '送信する',
-      submittedMessage: 'お問い合わせを受け付けました。内容を確認のうえ、担当者よりご連絡いたします。',
     },
   },
   en: {
@@ -493,34 +453,11 @@ export const translations: Record<Lang, Dict> = {
     contact: {
       label: 'CONTACT',
       heading: 'Contact Us',
-      intro: 'For questions about our stores, menu, or recruitment, please use the form below or call us.',
+      intro: 'Please call us with any questions about our stores, menu, or recruitment.',
       phoneHeading: 'Contact by Phone',
       phoneNumber: '06-6372-2061',
       phoneHoursLabel: 'Hours',
       phoneHours: '7:00–22:00 (including weekends and holidays)',
-      notesHeading: 'Notes Before Contacting Us',
-      notes: [
-        'Please do not repost or reuse the content of our reply emails.',
-        'Please check your spam settings so that our reply emails are not blocked.',
-        'Depending on your inquiry, we may contact you by phone or postal mail. If you would like materials sent to you, please include your address.',
-        'Please describe your inquiry as specifically as possible. We may be unable to respond to some inquiries.',
-        'Please avoid using half-width katakana, as it may not display or send correctly.',
-      ],
-      formHeading: 'Contact Form',
-      required: 'Required',
-      replyLabel: 'Reply Requested',
-      replyNo: 'No reply needed',
-      replyYes: 'Reply requested',
-      storeLabel: 'Store',
-      storePlaceholder: 'Select a store',
-      dateLabel: 'Visit Date / Time',
-      categoryLabel: 'Inquiry Category',
-      categoryPlaceholder: 'Please select',
-      categories: ['Reservations', 'Menu', 'Store / Hours', 'Feedback', 'Recruitment', 'Other'],
-      messageLabel: 'Your Message',
-      charCount: (n, max) => `${n} / ${max} characters`,
-      submit: 'Submit',
-      submittedMessage: 'Thank you. We have received your inquiry and will contact you if a reply is needed.',
     },
   },
   zh: {
@@ -673,34 +610,11 @@ export const translations: Record<Lang, Dict> = {
     contact: {
       label: 'CONTACT',
       heading: '咨询窗口',
-      intro: '如对门店、菜单或招聘等有任何意见或疑问，请通过以下表单或电话与我们联系。',
+      intro: '如对门店、菜单或招聘等有任何意见或疑问，请致电咨询。',
       phoneHeading: '电话咨询',
       phoneNumber: '06-6372-2061',
       phoneHoursLabel: '受理时间',
       phoneHours: '7:00〜22:00（含周末及节假日）',
-      notesHeading: '咨询须知',
-      notes: [
-        '请勿转载或二次利用我们回复邮件中的内容。',
-        '请检查垃圾邮件设置，以免我方的回复邮件被屏蔽。',
-        '根据咨询内容，我们可能通过电话或邮寄方式与您联系。如需邮寄资料，请务必填写您的地址。',
-        '请尽可能具体地填写咨询内容。视内容而定，我们可能无法回复，敬请谅解。',
-        '请使用全角片假名输入，半角片假名可能导致显示或发送异常。',
-      ],
-      formHeading: '咨询表单',
-      required: '必填',
-      replyLabel: '是否需要回复',
-      replyNo: '不需要回复',
-      replyYes: '需要回复',
-      storeLabel: '使用门店',
-      storePlaceholder: '请选择门店',
-      dateLabel: '使用日期/预定日期',
-      categoryLabel: '咨询类别',
-      categoryPlaceholder: '请选择',
-      categories: ['预约相关', '菜单相关', '门店/营业时间相关', '意见与感想', '招聘相关', '其他'],
-      messageLabel: '咨询内容',
-      charCount: (n, max) => `字数 ${n} / ${max}`,
-      submit: '提交',
-      submittedMessage: '我们已收到您的咨询，将在确认内容后与您联系。',
     },
   },
   ko: {
@@ -853,34 +767,11 @@ export const translations: Record<Lang, Dict> = {
     contact: {
       label: 'CONTACT',
       heading: '문의 창구',
-      intro: '매장, 메뉴, 채용 등에 관한 의견이나 질문은 아래 양식 또는 전화로 접수해 주세요.',
+      intro: '매장, 메뉴, 채용 등에 관한 의견이나 질문은 전화로 문의해 주세요.',
       phoneHeading: '전화 문의',
       phoneNumber: '06-6372-2061',
       phoneHoursLabel: '접수 시간',
       phoneHours: '7:00〜22:00（주말 및 공휴일 포함）',
-      notesHeading: '문의 시 주의사항',
-      notes: [
-        '저희가 보내드리는 회신 메일의 내용은 전재·재사용을 삼가 주세요.',
-        '회신 메일이 차단되지 않도록 스팸 메일 설정을 확인해 주세요.',
-        '문의 내용에 따라 전화나 우편 등으로 연락드릴 수 있습니다. 자료 발송을 원하시는 경우 주소를 반드시 입력해 주세요.',
-        '문의 내용은 구체적으로 입력해 주세요. 내용에 따라 답변이 어려운 경우가 있을 수 있습니다.',
-        '반각 가타카나로 입력하시면 표시·전송 시 오류가 발생할 수 있으니 반드시 전각 가타카나로 입력해 주세요.',
-      ],
-      formHeading: '문의 양식',
-      required: '필수',
-      replyLabel: '답신 희망 여부',
-      replyNo: '답신을 희망하지 않음',
-      replyYes: '답신을 희망함',
-      storeLabel: '이용 매장',
-      storePlaceholder: '매장을 선택해 주세요',
-      dateLabel: '이용 일시 / 예정 일시',
-      categoryLabel: '문의 카테고리',
-      categoryPlaceholder: '선택해 주세요',
-      categories: ['예약 관련', '메뉴 관련', '매장·영업시간 관련', '의견·감상', '채용 관련', '기타'],
-      messageLabel: '문의 내용',
-      charCount: (n, max) => `글자 수 ${n} / ${max}`,
-      submit: '전송하기',
-      submittedMessage: '문의가 접수되었습니다. 내용 확인 후 담당자가 연락드리겠습니다.',
     },
   },
 };

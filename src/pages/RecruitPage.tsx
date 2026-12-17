@@ -1,5 +1,4 @@
-import { ChevronRight, Clock, MapPin, Phone, Users } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Clock, MapPin, Phone, Users } from 'lucide-react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { useT } from '../i18n/LanguageContext';
@@ -128,26 +127,16 @@ export default function RecruitPage() {
               <h2 className="font-serif text-2xl md:text-3xl font-bold text-soba-ink">応募・お問い合わせ</h2>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-5">
-              <div className="bg-cream-50 border border-cream-200 p-6 text-center">
-                <p className="font-bold text-soba-ink mb-3">お電話でのお問い合わせ</p>
-                <p className="flex items-center justify-center gap-2 font-serif text-2xl md:text-3xl font-black text-soba-ink mb-2">
-                  <Phone size={24} className="text-soba-red" />
-                  {t.contact.phoneNumber}
-                </p>
-                <p className="text-sm text-soba-ink/65">受付時間：{t.contact.phoneHours}</p>
-              </div>
-
-              <div className="bg-cream-50 border border-cream-200 p-6 text-center flex flex-col items-center justify-center">
-                <p className="font-bold text-soba-ink mb-4">フォームからのお問い合わせ</p>
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center gap-2 bg-soba-red hover:bg-soba-red-dark text-white px-8 py-3 font-bold transition-colors shadow-sm"
-                >
-                  <span>お問い合わせ窓口へ</span>
-                  <ChevronRight size={18} />
-                </Link>
-              </div>
+            <div className="max-w-xl mx-auto bg-cream-50 border border-cream-200 p-6 text-center">
+              <p className="font-bold text-soba-ink mb-2">{t.contact.phoneHeading}</p>
+              <a
+                href={`tel:${t.contact.phoneNumber}`}
+                className="inline-flex items-center justify-center gap-2 mb-2 py-2 font-serif text-xl sm:text-2xl md:text-3xl font-black text-soba-ink underline-offset-4 hover:text-soba-red hover:underline"
+              >
+                <Phone size={24} className="text-soba-red shrink-0" aria-hidden="true" />
+                <span className="whitespace-nowrap">{t.contact.phoneNumber}</span>
+              </a>
+              <p className="text-sm text-soba-ink/65">{t.contact.phoneHoursLabel}：{t.contact.phoneHours}</p>
             </div>
 
             <p className="mt-6 text-xs text-center text-soba-ink/55 leading-relaxed">
