@@ -30,7 +30,7 @@ export default function Recommend() {
                 <img
                   src={link.poster}
                   alt=""
-                  className={`block h-full w-full ${link.posterFit === 'contain' ? 'bg-cream-50 object-contain' : 'object-cover'}`}
+                  className={`block ${link.posterClassName ?? 'h-full w-full object-cover'}`}
                   draggable={false}
                 />
               );

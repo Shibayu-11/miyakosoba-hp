@@ -29,7 +29,7 @@ export const news: NewsItem[] = [
       zh: '天妇罗脆粒米饭搭配荞麦面或乌冬面，售价380日元。从开门营业至上午10点30分供应。',
       ko: '텐카스 밥과 소바 또는 우동을 380엔에 즐겨 보세요. 개점부터 오전 10시 30분까지 판매합니다.',
     },
-    image: '/images/news-morning-tenkasu-gohan-202612.jpg',
+    image: '/images/news-morning-tenkasu-gohan-noren.png',
     body: {
       ja: '都そば初のモーニングメニュー「朝の天かすごはんセット」が登場しました。\n\nほかほかの白米にサクサクの天かすをのせ、都そば自慢の丼ダレと七味をかけた天かすごはん。お供の麺は、そば・うどんからお選びいただけます。七味はたっぷりかけるのがおすすめです。\n\n「立ち食いそばといえばこれ」と言っていただけるよう、約半年かけて考えた朝の一品です。毎日頑張るお客様の朝を支えたいという思いから、380円でご用意しました。\n\n【価格】380円\n【提供時間】開店から午前10時30分まで\n\n皆様のご来店を心よりお待ちしております。',
       en: 'Miyako Soba’s first breakfast menu is here: the Morning Tenkasu Rice Set.\n\nWarm white rice is topped with crispy tempura crumbs, our signature rice bowl sauce and shichimi chili spice. Choose soba or udon on the side. We recommend a generous sprinkle of shichimi.\n\nWe spent about six months developing a breakfast that feels at home at a standing soba shop. We’re offering it for ¥380 to give our hard-working guests a good start to the day.\n\nPrice: ¥380\nHours: From opening until 10:30 a.m.\n\nWe look forward to welcoming you.',

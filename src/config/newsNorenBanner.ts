@@ -21,8 +21,8 @@ export type NewsNorenBannerLink = {
    * 一度サイトを見た人には最大7日間、古いポスターが表示されたままになる。
    */
   poster?: string;
-  /** ポスターの価格や提供時間が端にある場合は、余白を入れて全体を表示する。 */
-  posterFit?: 'contain';
+  /** 添付画像に木の棒や余白が含まれる場合に、枠内に表示する範囲を指定する。 */
+  posterClassName?: string;
 };
 
 export const newsNorenBanner = {
@@ -45,8 +45,9 @@ export const newsNorenBanner = {
       label: '都そばのモーニング「朝の天かすごはんセット」',
       // 背景バナー上の掛け軸の実寸（1748x900 中の x348-669 / y240-707）。枠の比率は 322:468。
       className: 'left-[19.908%] top-[26.667%] h-[52%] w-[18.421%]',
-      poster: '/images/news-morning-tenkasu-gohan-202612.jpg',
-      posterFit: 'contain',
+      poster: '/images/news-morning-tenkasu-gohan-noren.png',
+      // 元画像（1027×1531）の布部分 x38〜988、y152〜1498 を既存の掛け軸に重ねる。
+      posterClassName: 'absolute left-[-4%] top-[-11.293%] h-[113.744%] w-[108.105%] max-w-none',
     },
     {
       to: '/news/miyakosoba-no-hi-202606',
